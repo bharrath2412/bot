@@ -106,3 +106,10 @@ npm run dev                  # http://localhost:3000
 
 The schema is created automatically at startup. You can also sync the schema
 manually with `npm run db:push` (uses `drizzle.config.ts` + `DATABASE_URL`).
+
+## CI (GitHub Actions)
+
+A ready-to-use workflow (typecheck, lint, production build) ships at
+`.github/workflows.example/ci.yml`. To enable it, rename the folder to
+`workflows` in a commit pushed with an account that has full repository
+permissions (GitHub requires the `workflows` permission for those files).
